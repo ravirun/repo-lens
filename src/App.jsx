@@ -163,7 +163,7 @@ function App() {
         value={search}
         onChange={(event) => setSearch(event.target.value)}
       />
-      <button onClick={() => setSearch("")}>
+      <button disabled={!search} onClick={() => setSearch("")}>
         clear search
       </button>
       <form onSubmit={loadRepository}>
