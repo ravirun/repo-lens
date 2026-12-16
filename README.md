@@ -44,7 +44,7 @@ npm run preview
 
 ## Tests
 
-Currently 10 automated tests cover:
+Currently 11 automated tests cover:
 
 - Repository card rendering, zero stars and a null description.
 - Demo search, clearing and unmatched searches.
@@ -53,6 +53,7 @@ Currently 10 automated tests cover:
 - HTTP 404 and rejected network requests.
 - Restoring a saved favorite and persisting its removal.
 - Recovery from malformed saved JSON.
+- Clearing whitespace-only search input.
 
 Lookup tests mock fetch rather than calling GitHub.
 Tests run in jsdom, not a real browser.

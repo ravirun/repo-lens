@@ -242,3 +242,21 @@ test('handles invalid JSON in saved favorites', () => {
         screen.getByText('No favorites yet.')
     ).toBeInTheDocument()
 })
+
+
+test('clears whitespace from the search input', async ()=>{
+const user = userEvent.setup()
+  render(<App />)
+
+const searchInput = screen.getByRole('searchbox', {
+  name: 'Search repositories',
+})
+const clearButton = screen.getByRole('button', {
+  name: 'clear search',
+})
+await user.type(searchInput, '   ')
+expect(clearButton).toBeEnabled()
+await user.click(clearButton)
+
+expect(searchInput).toHaveValue("")
+})
