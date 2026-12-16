@@ -54,7 +54,7 @@ test('shows no results for an unmatched search', async () => {
   await user.type(search, ' ZZZZ ')
 
   expect(screen.getByRole('status')).toHaveTextContent(
-  'No repositories found.'
+  'No repositories found for " ZZZZ ".'
 )
 
   expect(search).toHaveValue(' ZZZZ ')

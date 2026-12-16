@@ -212,7 +212,7 @@ function App() {
 ))}
       <p>You typed: {search}</p>
       {filteredRepositories.length === 0 && (
-        <p role="status">No repositories found.</p>
+        <p role="status">No repositories found for "{search}".</p>
       )}
       {filteredRepositories.map((repo) => (
         <RepositoryCard key={repo.name} data={repo} />
